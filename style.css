@@ -1,0 +1,104 @@
+.basic{
+  background-color: #EEEEFF;
+  font-family: "Lexend";
+  color:rgb(27, 29, 31);
+  font-size: 14px;
+  line-height: normal;
+
+}
+
+#main-title{
+  color: #726f9c;
+  font-family: "Space Grotesk";
+  font-size: 30;
+  margin: 0;
+}
+
+.second-title{
+  color: #28587B;
+  font-family: "Space Grotesk";
+  font-size: medium;
+  margin-bottom: 15;
+  font-size: 20;
+}
+p {
+  margin-bottom: 50px;
+}
+.link{
+  text-decoration: none;
+  color: #e7d1f3;
+}
+
+#button:hover {
+  background-color: #cd1fda;
+  padding: 20px;
+}
+
+.card-main{
+  background-color: #EEEEFF;
+  border-top: 2px solid rgb(7, 4, 4);
+  border-right: 2px solid rgb(7, 4, 4);
+  border-bottom: 2px solid rgb(7, 4, 4);
+  border-left: 2px solid rgb(7, 4, 4);
+  margin-bottom: 20px;
+  margin-left: 400px;
+  margin-right: 400px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 3px grey;
+  padding-bottom: 50px;
+}
+
+.card-second{
+  background-color: #EEEEFF;
+  border-top: 2px solid rgb(7, 4, 4);
+  border-right: 2px solid rgb(7, 4, 4);
+  border-bottom: 2px solid rgb(7, 4, 4);
+  border-left: 2px solid rgb(7, 4, 4);
+  margin-bottom: 0;
+  margin-left: 400;
+  margin-right: 400;
+  border-radius: 10px;
+  box-shadow: 2px 2px 3px grey;
+}
+
+#margin-top{
+  margin-top: 50;
+}
+
+.text-center{
+  text-align: center;
+}
+
+.img-circle{
+  width: 200;
+  height: 200;
+  border-radius: 80px;
+}
+
+#button{
+  background: #28587B;
+  padding: 15px;
+  border: 1px solid #28587B;
+  border-radius: 10px;
+  margin-top: 100px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+  padding-left: 0px;
+}
+
+.logo-size{
+  font-size: 35px;
+}
+
+.logo-size:hover{
+  color: #cd1fda;
+  font-size: 50px;
+}
+
+.background{
+  background-image: url("https://s3.envato.com/files/250447808/preview.jpg");
+}
